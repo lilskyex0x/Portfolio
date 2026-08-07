@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-void text-zinc-100 font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-accent/25 text-accent;
+  }
+}
+
+@layer components {
+  .section-label {
+    @apply font-mono text-xs font-medium uppercase tracking-[0.2em] text-accent;
+  }
+
+  .bento-cell {
+    @apply relative overflow-hidden rounded-2xl border border-border bg-surface
+      transition-all duration-500 hover:border-zinc-600;
+  }
+
+  .glow-border {
+    @apply relative;
+  }
+
+  .glow-border::before {
+    content: '';
+    @apply pointer-events-none absolute -inset-px rounded-2xl opacity-0 transition-opacity duration-500;
+    background: linear-gradient(135deg, #22d3ee40, transparent 40%, #fbbf2440);
+  }
+
+  .glow-border:hover::before {
+    @apply opacity-100;
+  }
+
+  .tag {
+    @apply inline-flex items-center rounded-md border border-border bg-elevated px-2.5 py-1
+      font-mono text-xs text-zinc-400 transition-colors duration-300
+      hover:border-accent/40 hover:text-accent;
+  }
+
+  .btn-cyan {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-accent px-7 py-3
+      text-sm font-semibold text-void transition-all duration-300
+      hover:shadow-[0_0_30px_rgba(34,211,238,0.35)] hover:brightness-110
+      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-void
+      active:scale-[0.97];
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-border
+      bg-transparent px-7 py-3 text-sm font-semibold text-zinc-300
+      transition-all duration-300 hover:border-accent/50 hover:text-accent
+      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-void
+      active:scale-[0.97];
+  }
+
+  .project-card {
+    @apply relative flex-shrink-0 overflow-hidden rounded-2xl border border-border bg-surface
+      transition-all duration-500 hover:-translate-y-1 hover:border-accent/30
+      hover:shadow-[0_20px_60px_-15px_rgba(34,211,238,0.15)];
+  }
+}
+
+@layer utilities {
+  .delay-100 { animation-delay: 100ms; }
+  .delay-200 { animation-delay: 200ms; }
+  .delay-300 { animation-delay: 300ms; }
+  .delay-400 { animation-delay: 400ms; }
+  .delay-500 { animation-delay: 500ms; }
+  .delay-600 { animation-delay: 600ms; }
+  .delay-700 { animation-delay: 700ms; }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-accent via-white to-accent-warm bg-300% bg-clip-text text-transparent;
+    animation: gradientX 6s ease infinite;
+  }
+
+  .noise {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    opacity: 0.03;
+  }
+
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
