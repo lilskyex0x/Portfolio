@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { siteConfig } from '../data/portfolio';
 
-const words = ['engineer', 'scientist', 'analyst', 'builder'];
+const words = ['engineer', 'developer', 'analyst', 'builder'];
 
 export default function Hero() {
   const [wordIdx, setWordIdx] = useState(0);
