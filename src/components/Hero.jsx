@@ -41,8 +41,7 @@ export default function Hero() {
               </span>
             </h1>
             <p className="opacity-0 animate-slide-up delay-300 mt-8 max-w-lg text-lg leading-relaxed text-zinc-400">
-              Crafting intelligent systems where full-stack engineering meets machine learning —
-              turning raw data into products people actually use.
+              Software Engineering student in Bangkok who loves turning ideas into working products, from computer vision and IoT to LLM apps. I test what I build and I'm always learning.
             </p>
             <div className="opacity-0 animate-slide-up delay-400 mt-10 flex flex-wrap gap-4">
               <a href="#projects" className="btn-cyan">
