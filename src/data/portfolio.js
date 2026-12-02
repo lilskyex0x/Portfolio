@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Aung Pyae Khant",
   initials: "APK",
   profileImage: "/Profile.jpeg",
-  role: "Full-Stack Engineer & Data Scientist",
+  role: "Full-Stack Web developer & Software Engineer",
 };
 
 export const skills = [
