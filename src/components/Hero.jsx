@@ -56,17 +56,17 @@ export default function Hero() {
 
           {/* Profile bento */}
           <div className="bento-cell opacity-0 animate-slide-up delay-200 md:col-span-4 flex flex-col items-center justify-center p-6 md:p-8">
-            <div className="relative">
+            <div className="relative mx-auto">
               <div className="absolute -inset-4 rounded-full bg-gradient-to-br from-accent/30 to-accent-warm/20 blur-lg animate-float" />
               <div className="relative h-40 w-40 overflow-hidden rounded-full border-2 border-accent/30 ring-4 ring-accent/10 md:h-48 md:w-48">
                 <img
                   src={siteConfig.profileImage}
                   alt={`Portrait of ${siteConfig.name}`}
-                  className="h-full w-full scale-x-[1.1] scale-y-110 object-cover object-[42%_18%]"
+                  className="h-full w-full object-cover object-[50%_18%]"
                 />
               </div>
             </div>
-            <p className="mt-5 font-mono text-xs text-zinc-500">{siteConfig.role}</p>
+            <p className="mt-5 w-full text-center font-mono text-xs text-zinc-500">{siteConfig.role}</p>
           </div>
 
           {/* Stat cells */}
