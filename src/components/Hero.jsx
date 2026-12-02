@@ -28,7 +28,7 @@ export default function Hero() {
         <div className="grid w-full gap-4 md:grid-cols-12 md:grid-rows-[auto_auto_auto] md:gap-5">
           {/* Main headline cell */}
           <div className="bento-cell glow-border md:col-span-8 md:row-span-2 p-8 md:p-12 lg:p-14">
-            <p className="section-label opacity-0 animate-fade-in">Available for work</p>
+            <p className="section-label opacity-0 animate-fade-in">OPEN TO INTERNSHIPS · JUL 2027</p>
             <h1 className="mt-6 opacity-0 animate-slide-up delay-100 text-3xl font-bold leading-[1.08] tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
               {siteConfig.name}
               <br />
