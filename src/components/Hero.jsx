@@ -71,9 +71,9 @@ export default function Hero() {
 
           {/* Stat cells */}
           {[
-            { value: '6+', label: 'Years', delay: 'delay-300' },
+            { value: '5+', label: 'Years', delay: 'delay-300' },
             { value: '30+', label: 'Projects', delay: 'delay-400' },
-            { value: '12', label: 'ML Models', delay: 'delay-500' },
+            { value: '3', label: 'ML Models', delay: 'delay-500' },
             { value: '∞', label: 'Coffee', delay: 'delay-600' },
           ].map((stat) => (
             <div
