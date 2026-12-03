@@ -34,7 +34,7 @@ export default function Hero() {
               <br />
               <span className="text-zinc-500">is a </span>
               <span
-                className={`text-gradient inline-block transition-all duration-400 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'
+                className={`text-gradient inline-block transition-all duration-500 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2'
                   }`}
               >
                 {words[wordIdx]}

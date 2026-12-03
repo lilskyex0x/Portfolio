@@ -18,7 +18,7 @@ export default function Experience() {
                 className="group grid gap-4 border-t border-border py-10 md:grid-cols-12 md:gap-8"
               >
                 <div className="md:col-span-3">
-                  <span className="font-mono text-3xl font-bold text-zinc-700 transition-colors duration-300 group-hover:text-accent md:text-4xl">
+                  <span className="font-mono text-3xl font-bold text-zinc-700 transition-colors duration-500 group-hover:text-accent md:text-4xl">
                     {year}
                   </span>
                   <p className="mt-1 font-mono text-xs text-zinc-600">{item.period}</p>

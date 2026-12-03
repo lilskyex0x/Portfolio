@@ -60,7 +60,7 @@ export default function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={link.name}
-                  className="flex h-12 w-12 items-center justify-center rounded-full border border-border text-zinc-500 transition-all duration-300 hover:border-accent hover:text-accent hover:shadow-[0_0_20px_rgba(34,211,238,0.15)]"
+                  className="flex h-12 w-12 items-center justify-center rounded-full border border-border text-zinc-500 transition-all duration-500 hover:border-accent hover:text-accent hover:shadow-[0_0_20px_rgba(34,211,238,0.15)]"
                 >
                   {socialIcons[link.name]}
                 </a>
