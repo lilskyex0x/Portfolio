@@ -2,13 +2,57 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  color-scheme: dark;
+  --transition-duration: 500ms;
+  --color-void: 9 9 11;
+  --color-surface: 17 17 19;
+  --color-elevated: 24 24 27;
+  --color-border: 39 39 42;
+  --color-primary: 244 244 245;
+  --color-button-text: 9 9 11;
+  --color-zinc-300: 212 212 216;
+  --color-zinc-400: 161 161 170;
+  --color-zinc-500: 113 113 122;
+  --color-zinc-600: 82 82 91;
+  --color-zinc-700: 63 63 70;
+  --color-accent: 34 211 238;
+  --color-accent-warm: 251 191 36;
+  --color-accent-dim: 8 145 178;
+}
+
+html.light {
+  color-scheme: light;
+  --color-void: 250 250 250;
+  --color-surface: 255 255 255;
+  --color-elevated: 244 244 245;
+  --color-border: 228 228 231;
+  --color-primary: 24 24 27;
+  --color-button-text: 255 255 255;
+  --color-zinc-300: 63 63 70;
+  --color-zinc-400: 82 82 91;
+  --color-zinc-500: 113 113 122;
+  --color-zinc-600: 113 113 122;
+  --color-zinc-700: 161 161 170;
+  --color-accent: 14 116 144;
+  --color-accent-warm: 180 83 9;
+  --color-accent-dim: 21 94 117;
+}
+
 @layer base {
+  *,
+  *::before,
+  *::after {
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, box-shadow;
+    transition-duration: var(--transition-duration);
+  }
+
   html {
     scroll-behavior: smooth;
   }
 
   body {
-    @apply bg-void text-zinc-100 font-sans antialiased;
+    @apply bg-void text-primary font-sans antialiased;
   }
 
   ::selection {
@@ -42,13 +86,13 @@
 
   .tag {
     @apply inline-flex items-center rounded-md border border-border bg-elevated px-2.5 py-1
-      font-mono text-xs text-zinc-400 transition-colors duration-300
+      font-mono text-xs text-zinc-400 transition-colors duration-500
       hover:border-accent/40 hover:text-accent;
   }
 
   .btn-cyan {
     @apply inline-flex items-center justify-center gap-2 rounded-full bg-accent px-7 py-3
-      text-sm font-semibold text-void transition-all duration-300
+      text-sm font-semibold text-button-text transition-all duration-500
       hover:shadow-[0_0_30px_rgba(34,211,238,0.35)] hover:brightness-110
       focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-void
       active:scale-[0.97];
@@ -57,7 +101,7 @@
   .btn-ghost {
     @apply inline-flex items-center justify-center gap-2 rounded-full border border-border
       bg-transparent px-7 py-3 text-sm font-semibold text-zinc-300
-      transition-all duration-300 hover:border-accent/50 hover:text-accent
+      transition-all duration-500 hover:border-accent/50 hover:text-accent
       focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-void
       active:scale-[0.97];
   }

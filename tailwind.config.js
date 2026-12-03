@@ -4,19 +4,32 @@ export default {
   theme: {
     extend: {
       colors: {
-        void: '#09090B',
-        surface: '#111113',
-        elevated: '#18181B',
-        border: '#27272A',
+        void: 'rgb(var(--color-void) / <alpha-value>)',
+        surface: 'rgb(var(--color-surface) / <alpha-value>)',
+        elevated: 'rgb(var(--color-elevated) / <alpha-value>)',
+        border: 'rgb(var(--color-border) / <alpha-value>)',
+        primary: 'rgb(var(--color-primary) / <alpha-value>)',
+        'button-text': 'rgb(var(--color-button-text) / <alpha-value>)',
+        white: 'rgb(var(--color-primary) / <alpha-value>)',
+        zinc: {
+          300: 'rgb(var(--color-zinc-300) / <alpha-value>)',
+          400: 'rgb(var(--color-zinc-400) / <alpha-value>)',
+          500: 'rgb(var(--color-zinc-500) / <alpha-value>)',
+          600: 'rgb(var(--color-zinc-600) / <alpha-value>)',
+          700: 'rgb(var(--color-zinc-700) / <alpha-value>)',
+        },
         accent: {
-          DEFAULT: '#22D3EE',
-          warm: '#FBBF24',
-          dim: '#0891B2',
+          DEFAULT: 'rgb(var(--color-accent) / <alpha-value>)',
+          warm: 'rgb(var(--color-accent-warm) / <alpha-value>)',
+          dim: 'rgb(var(--color-accent-dim) / <alpha-value>)',
         },
       },
       fontFamily: {
         sans: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+      },
+      transitionDuration: {
+        500: 'var(--transition-duration)',
       },
       animation: {
         'fade-in': 'fadeIn 0.7s ease-out forwards',
